@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>student.exe: Antarktīda</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-top">
+    <div>
+      <h1>student.exe: Antarktīda</h1>
+      <p>Viena darba nedēļa Datorikas nodaļas studenta dzīvē</p>
+    </div>
+
+    <button id="menuToggle" class="menu-toggle" aria-label="Atvērt navigāciju">
+      ☰
+    </button>
+  </div>
+
+  <nav id="mainNav">
+    <a href="#home">Sākums</a>
+    <a href="#init">init()</a>
+    <a href="#compile">compile()</a>
+    <a href="#debug">debug()</a>
+    <a href="#process">process_data()</a>
+    <a href="#shutdown">shutdown()</a>
+  </nav>
+
+  <button id="themeToggle">Tumšais režīms</button>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Antarktīdas simulācija</h2>
+      <p>
+        Šī vietne attēlo vienu datorikas studenta nedēļu kā programmas izpildi.
+        Antarktīda, pingvīni un zobenvalis tiek izmantoti kā metafora studenta ikdienai.
+        <br><br>
+        Katru nedēļu tiek palaista viena un tā pati programma - student.exe. 
+        Tās darbības laikā tiek inicializēti plāni, apkopotas zināšanas, meklētas kļūdas, analizēti dati un beigās sistēma tiek korekti izslēgta. 
+        <br><br>
+        Antarktīdas iemītnieki šajā vietnē simbolizē dažādus studenta dzīves posmus vienas darba nedēļas laikā.
+      </p>
+
+      <div class="terminal-box">
+        <span class="prompt">&gt;</span> palaist student.exe
+      </div>
+
+      <div class="section-actions">
+        <a href="#init" class="command-button primary">Izpildīt</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="img/igloo.png" alt="Igloo ilustrācija">
+    </div>
+  </section>
+
+  <div class="divider">
+    <img src="img/snowflake.png" alt="Sniegpārsliņas ilustrācija">
+  </div>
+
+  <section id="init" class="content-section">
+    <img src="img/emperor.png" alt="Imperatorpingvīna ilustrācija">
+    <div>
+      <h2><span class="code">init()</span> — nedēļas inicializācija</h2>
+      <p>
+        Nedēļa sākas ar inicializācijas posmu. Tāpat kā programma pirms darba sagatavo nepieciešamos resursus, 
+        arī es nedēļas sākumā pārskatu e-studiju vidi, lekciju grafiku un tuvākos termiņus. Šajā posmā tiek izveidots nedēļas plāns un noteiktas prioritātes. 
+        Datorikas studijās bieži vienlaikus notiek vairāki kursi, tāpēc svarīgi saprast, kuri uzdevumi ir steidzamākie un kuriem nepieciešams vairāk laika. 
+        <br><br>
+        Papildus studijām manas nedēļas daļa ir arī darbs klimata un datu analīzes jomā. Tāpēc nedēļas plānošanā jāņem vērā gan universitātes uzdevumi, 
+        gan profesionālie pienākumi. Dažreiz nepieciešams ieplānot laiku programmēšanai, citreiz datu apstrādei vai literatūras lasīšanai.
+        <br><br>
+        Šo posmu simbolizē imperatorpingvīns, jo tas ir lielākais no Antarktīdas pingvīniem. Tāpat arī nedēļas sākumā tiek veidots pamats visām turpmākajām aktivitātēm.
+      </p>
+
+      <div class="terminal-box">
+        <span class="prompt">&gt;</span> izpildīt init()
+      </div>
+
+      <div class="section-actions">
+        <a href="#compile" class="command-button primary">Izpildīt</a>
+
+        <div class="secondary-actions">
+          <a href="#home" class="command-button secondary">Uz sākumu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <img src="img/snowflake.png" alt="Sniegpārsliņas ilustrācija">
+  </div>
+
+  <section id="compile" class="content-section">
+    <img src="img/adelie.png" alt="Adeles pingvīna ilustrācija">
+    <div>
+      <h2><span class="code">compile()</span> — lekcijas</h2>
+      <p>
+        Pēc inicializācijas seko zināšanu apkopošana. Programmēšanā kompilēšana pārvērš avota kodu izpildāmā programmā, bet studijās šo procesu var salīdzināt ar lekcijām. 
+        Lekciju laikā tiek iegūtas jaunas zināšanas, kuras vēlāk būs jāizmanto praktiskajos darbos un projektos.
+        <br><br>
+        Datorikas studijās lekcijas aptver dažādas tēmas - algoritmus, datubāzes, tīmekļa tehnoloģijas, statistiku un citas jomas. 
+        Daļa nodarbību notiek klātienē, daļa digitālajās platformās. Nereti lekcijās rodas idejas, kuras vēlāk iespējams izmantot citos studiju kursos vai darbā.
+        <br><br>
+        Šis posms ne vienmēr ir viegls, jo jaunā informācija sākumā var šķist sarežģīta. Tomēr tieši šeit tiek veidots zināšanu pamats, 
+        uz kura balstās viss pārējais studiju process.
+        <br><br>
+        Šo sadaļu simbolizē Adeles pingvīns - aktīvs, ziņkārīgs un nepārtraukti kustībā.
+      </p>
+
+      <div class="terminal-box">
+        <span class="prompt">&gt;</span> izpildīt compile()
+      </div>
+
+      <div class="section-actions">
+        <a href="#debug" class="command-button primary">Izpildīt</a>
+
+        <div class="secondary-actions">
+          <a href="#init" class="command-button secondary">Iepriekšējā komanda</a>
+          <a href="#home" class="command-button secondary">Uz sākumu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <img src="img/snowflake.png" alt="Sniegpārsliņas ilustrācija">
+  </div>
+
+  <section id="debug" class="content-section">
+    <img src="img/chinstrap.png" alt="Zodsiksnas pingvīna ilustrācija">
+    <div>
+      <h2><span class="code">debug()</span> — praktiskie darbi</h2>
+      <p>
+        Kad zināšanas iegūtas, sākas to pārbaude praksē. Programmēšanā kļūdu meklēšana jeb debugging ir neatņemama procesa daļa. Līdzīgi ir arī studijās. 
+        Praktisko darbu laikā teorija tiek pārvērsta reālos risinājumos, un tieši tad kļūst redzams, kas patiešām ir saprasts.
+        <br><br>
+        Dažkārt risinājums darbojas uzreiz, bet biežāk nākas meklēt kļūdas, pārlasīt dokumentāciju vai izmēģināt vairākus variantus. 
+        Šis process var būt laikietilpīgs, tomēr tieši tas palīdz apgūt jaunas prasmes. Katra atrisinātā problēma padara nākamo uzdevumu nedaudz vieglāku.
+        <br><br>
+        Praktiskie darbi ir vieta, kur teorija sastopas ar realitāti. Tie palīdz attīstīt loģisko domāšanu, pacietību un spēju analizēt problēmas.
+        <br><br>
+        Šo posmu simbolizē zodsiksnas pingvīns, kas ir enerģisks un neatlaidīgs, līdzīgi kā students, kurš cenšas atrast pēdējo kļūdu savā kodā.
+      </p>
+
+      <div class="terminal-box">
+        <span class="prompt">&gt;</span> izpildīt debug()
+      </div>
+
+      <div class="section-actions">
+        <a href="#process" class="command-button primary">Izpildīt</a>
+
+        <div class="secondary-actions">
+          <a href="#compile" class="command-button secondary">Iepriekšējā komanda</a>
+          <a href="#home" class="command-button secondary">Uz sākumu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <img src="img/snowflake.png" alt="Sniegpārsliņas ilustrācija">
+  </div>
+
+  <section id="process" class="content-section">
+    <img src="img/gentoo.png" alt="Džentū pingvīna ilustrācija">
+    <div>
+      <h2><span class="code">process_data()</span> — datu analīze</h2>
+      <p>
+        Viena no man svarīgākajām nedēļas daļām ir darbs ar datiem. Papildus studijām strādāju klimata un datu analīzes jomā, 
+        tādēļ liela daļa laika tiek veltīta datu apstrādei, analīzei un vizualizācijai. Šajā posmā iegūtā informācija tiek pārvērsta secinājumos un zināšanās.
+        <br><br>
+        Darbā bieži izmantoju Python, lai analizētu meteoroloģiskos un klimata datus. Tas ietver datu tīrīšanu, statistisko analīzi, 
+        grafiku veidošanu un rezultātu interpretāciju. Līdzīgas prasmes tiek izmantotas arī studijās, tādēļ darbs un mācības bieži papildina viens otru.
+        <br><br>
+        Datu analīze māca kritiski izvērtēt informāciju un nepieņemt secinājumus bez pierādījumiem. Katram rezultātam jābūt pamatotam ar datiem, nevis pieņēmumiem.
+        <br><br>
+        Šo sadaļu simbolizē džentū pingvīns, kurš ir ātrs un efektīvs, līdzīgi kā labi organizēts datu apstrādes process.
+      </p>
+
+      <div class="terminal-box">
+        <span class="prompt">&gt;</span> izpildīt process_data()
+      </div>
+
+      <div class="section-actions">
+        <a href="#shutdown" class="command-button primary">Izpildīt</a>
+
+        <div class="secondary-actions">
+          <a href="#debug" class="command-button secondary">Iepriekšējā komanda</a>
+          <a href="#home" class="command-button secondary">Uz sākumu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider">
+    <img src="img/snowflake.png" alt="Sniegpārsliņas ilustrācija">
+  </div>
+
+  <section id="shutdown" class="content-section">
+    <img src="img/orca.png" alt="Zobenvaļa ilustrācija">
+    <div>
+      <h2><span class="code">shutdown()</span> — nedēļas beigas</h2>
+      <p>
+        Pēc lekcijām, praktiskajiem darbiem un datu analīzes pienāk laiks sistēmas izslēgšanai. Nedēļas beigās svarīgi ir ne tikai pabeigt uzdevumus, 
+        bet arī izvērtēt paveikto un sagatavoties nākamajam ciklam.
+        <br><br>
+        Šajā posmā tiek pārskatīti sasniegtie rezultāti, pabeigti atlikušie darbi un sakārtotas piezīmes. Tā ir iespēja novērtēt, 
+        kas izdevās labi un kur vēl nepieciešams uzlabojums. Dažkārt tas nozīmē arī atpūtu, jo ilgtermiņā produktivitāte nav iespējama bez līdzsvara starp darbu 
+        un atjaunošanos.
+        <br><br>
+        Tāpat kā programma pēc darba pabeigšanas aizver procesus un atbrīvo resursus, arī cilvēkam nepieciešams laiks atpūtai. 
+        Tikai pēc pilnvērtīgas atjaunošanās iespējams veiksmīgi sākt nākamo nedēļu.
+        <br><br>
+        Šo posmu simbolizē zobenvalis - viens no Antarktīdas ekosistēmas augstākajiem plēsējiem, kas atgādina, ka katrs cikls kādreiz noslēdzas, lai sāktos nākamais.
+      </p>
+
+      <div class="terminal-box">
+        <span class="prompt">&gt;</span> izpildīt shutdown()
+      </div>
+
+      <div class="section-actions">
+        <a href="#home" class="command-button primary">Izpildīt</a>
+
+        <div class="secondary-actions">
+          <a href="#process" class="command-button secondary">Iepriekšējā komanda</a>
+          <a href="#home" class="command-button secondary">Uz sākumu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Autors: Eli Zobens</p>
+  <p>Darba nosaukums: student.exe: Antarktīda</p>
+  <p>72°S 40°E</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
